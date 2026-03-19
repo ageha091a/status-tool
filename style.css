@@ -1,0 +1,53 @@
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    font-family: sans-serif;
+    
+
+    background: linear-gradient(135deg, #ffaddb, #a0eaff, #fff0a0);
+    background-size: 300% 300%;
+    animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+.main-content {
+    background: rgba(255, 255, 255, 0.3); 
+    padding: 25px;
+    border-radius: 15px;
+    width: 450px;
+}
+
+.field {
+    margin-bottom: 15px;
+}
+
+input, textarea, select {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#log {
+    height: 150px;
+    overflow-y: auto;
+    background: white;
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+    white-space: pre-wrap;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}

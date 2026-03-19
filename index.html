@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ステータスツール</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-content">
+        <h1>agehanto Status tool</h1>
+        
+        <div class="field">
+            <label>トークン (1行に1つ):</label><br>
+            <textarea id="tokens" rows="5" cols="50"></textarea>
+        </div>
+
+        <div class="field">
+            <label>タイプ:</label>
+            <select id="actType">
+                <option value="0">プレイ中</option>
+                <option value="2">再生中</option>
+                <option value="3">視聴中</option>
+                <option value="5">競技中</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label>名前:</label>
+            <input type="text" id="actName">
+        </div>
+
+        <div class="field">
+            <label>詳細:</label>
+            <input type="text" id="actDetails">
+        </div>
+
+        <div class="actions">
+            <button id="connectBtn">一斉接続</button>
+            <button id="disconnectBtn">全切断</button>
+        </div>
+
+        <hr>
+        <div id="log"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
